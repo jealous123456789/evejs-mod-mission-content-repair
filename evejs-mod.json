@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "修复了一些已知bug\n重新编组了ded的普通怪以更适合难度梯队",
+  "changelog": "按难度梯队重新编组了怪群种类\n修复了已知bug",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -58,8 +58,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "8a40047b3f220d457c59044b2d3433777e043d6f51a9d97e211014f71041da5b",
-  "sizeBytes": 23425594,
+  "sha256": "0b36933e1f180c5540652e495069a8388503998bbc15c0e5b8e355ff9d79f2bf",
+  "sizeBytes": 10479242,
   "tags": [
     "任务",
     "修复",
