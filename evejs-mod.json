@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "任务进行了全量排查补充修复",
+  "changelog": "修服了故事线无法接的bug\n重新按wiki编成DED普通怪\n修复了boss被旧实例阻断的bug",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.6/mission-content-repair-1.3.6.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.7/mission-content-repair-1.3.7.zip"
     }
   ],
   "evejsVersions": [
@@ -58,8 +58,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "e97256399fe21b1487876e93cb3cf72e329135d0f03b430125ebbbcea33a31dc",
-  "sizeBytes": 10477718,
+  "sha256": "0f0d29eb41075d710009501d261d98d8206570a4e2b6f2151af79eb9da9dbbde",
+  "sizeBytes": 23425590,
   "tags": [
     "任务",
     "修复",
@@ -67,5 +67,5 @@
     "安全代理人",
     "史诗线"
   ],
-  "version": "1.3.6"
+  "version": "1.3.7"
 }
