@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "",
+  "changelog": "修正了bug",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "b6b872e2b785b679cce5ab1f781ac785d211788568e23af71af917a082766a6c",
-  "sizeBytes": 10557819,
+  "sha256": "7ab31600596dd76f419c9c3397232c93bcc5fba26532de43a5542e4e5b475370",
+  "sizeBytes": 7308705,
   "tags": [
     "任务",
     "修复",
