@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "增加远征修复，包括异常触发单站远征及非评级复合体多链远征\n增加非评级复合体修复\n修复部分反馈任务及DEDbug",
+  "changelog": "增加了海盗叛乱，海盗要塞，海盗索迪约及相关玩法的测试版\n修复了部分远征无法跃迁到目的地的bug",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.9/mission-content-repair-1.3.9.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.0/mission-content-repair-1.4.0.zip"
     }
   ],
   "evejsVersions": [
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "14431ab08bbc6dd469a1edf613489adc93ba61c5f2d4300f9daa42abeb95cf8c",
-  "sizeBytes": 21144639,
+  "sha256": "df527a18579b736ebee9d2baf0232787341ed788d6c21f4e580c4684db1ffb45",
+  "sizeBytes": 21261681,
   "tags": [
     "任务",
     "修复",
@@ -66,5 +66,5 @@
     "安全代理人",
     "史诗线"
   ],
-  "version": "1.3.9"
+  "version": "1.4.0"
 }
