@@ -5,19 +5,19 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "修正了bug",
+  "changelog": "增加远征修复，包括异常触发单站远征及非评级复合体多链远征\n增加非评级复合体修复\n修复部分反馈任务及DEDbug",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
   ],
   "delisted": false,
-  "description": "对安全代理人任务，史诗线，故事线，DED死亡空间进行全面精修",
-  "displayName": "任务及DED死亡空间修复",
+  "description": "对安全代理人任务，史诗线，故事线，DED死亡空间，远征及非评级复合体进行全面精修",
+  "displayName": "任务，远征，DED，非评级修复",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.8/mission-content-repair-1.3.8.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.9/mission-content-repair-1.3.9.zip"
     }
   ],
   "evejsVersions": [
@@ -43,7 +43,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-12",
   "readme": [
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
     "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "7ab31600596dd76f419c9c3397232c93bcc5fba26532de43a5542e4e5b475370",
-  "sizeBytes": 7308705,
+  "sha256": "14431ab08bbc6dd469a1edf613489adc93ba61c5f2d4300f9daa42abeb95cf8c",
+  "sizeBytes": 21144639,
   "tags": [
     "任务",
     "修复",
@@ -66,5 +66,5 @@
     "安全代理人",
     "史诗线"
   ],
-  "version": "1.3.8"
+  "version": "1.3.9"
 }
