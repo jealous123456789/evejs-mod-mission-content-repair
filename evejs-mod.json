@@ -5,19 +5,19 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "新增了海盗要塞，海盗索迪约，海盗叛乱，军事行动第二轮测试版\n修复了一些任务bug",
+  "changelog": "更新血袭者索迪约测试版",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
   ],
   "delisted": false,
   "description": "对安全代理人任务，史诗线，故事线，DED死亡空间，远征及非评级复合体进行全面精修",
-  "displayName": "任务，远征，DED，非评级修复",
+  "displayName": "任务，远征，DED，非评级，海盗要塞修复",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.1/mission-content-repair-1.4.1.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.2/mission-content-repair-1.4.2.zip"
     }
   ],
   "evejsVersions": [
@@ -43,7 +43,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-14",
   "readme": [
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
     "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
@@ -53,18 +53,18 @@
     "海盗要塞会自动刷新，可组队攻打；受到攻击后按阶段召唤响应舰队和增援，摧毁后结算赏金、装甲舱和残骸。",
     "海盗叛乱在五个系统内推进，玩家可通过腐化或镇压提升阶段，阶段提升后暴露海盗据点，摧毁后结算忠诚点。",
     "阵营战争支持民兵归属、领地设施和忠诚点结算；阵营战役支持多阶段目标、军事行动和奖励结算。",
-    "感谢 materal 大佬、一闪一闪亮晶大佬和柯南大佬提供任务修复内容与任务数据。"
+    "感谢 materal 大佬、一闪一闪亮晶大佬和柯南大佬提供任务修复内容与任务数据。感谢你比晚风温柔（Mimataer）大佬的远征模组参考。感谢快乐水加冰、飞翔的企鹅大佬的索迪约及海盗要塞的修复包参考。"
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "b1e6a4c009ba6cd2a9a1b8e7bb83088f558151aa2361175d9232f8977a407234",
-  "sizeBytes": 21379676,
+  "sha256": "657772a870e054f42df1174d9452e215f6c276f8b1be9e12c5a194ab6e8905d4",
+  "sizeBytes": 21590334,
   "tags": [
     "任务",
-    "修复",
-    "职业代理人",
     "安全代理人",
-    "史诗线"
+    "史诗线",
+    "远征",
+    "海盗要塞"
   ],
-  "version": "1.4.1"
+  "version": "1.4.2"
 }
