@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.4/mission-content-repair-1.4.4.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.5/mission-content-repair-1.4.5.zip"
     }
   ],
   "evejsVersions": [
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "9bfe74f2ea6a55f07b6f2b3f2d05bd7a3bb306c20c3138cfbc78f80b6b6a7be5",
-  "sizeBytes": 20395504,
+  "sha256": "67dad2303ad39f813ff4dfb3195def2e2f10410ec49d51d8a3ae889e027d8ab1",
+  "sizeBytes": 20399646,
   "tags": [
     "任务",
     "安全代理人",
@@ -66,5 +66,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.4"
+  "version": "1.4.5"
 }
