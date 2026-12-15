@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "更新血袭者索迪约测试版",
+  "changelog": "更新血袭者索迪约尝鲜版，测试强度",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.2/mission-content-repair-1.4.2.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.3/mission-content-repair-1.4.3.zip"
     }
   ],
   "evejsVersions": [
@@ -43,7 +43,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-15",
   "readme": [
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
     "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "e2a315d56b7316a0584e1f485d271cdcec46e0b5881d5f6a24671f9140557ac8",
-  "sizeBytes": 20336969,
+  "sha256": "b8a3f84625d3364184238347a8dcde1005bd182f3fd12e61f46e693f3a1e413c",
+  "sizeBytes": 20395160,
   "tags": [
     "任务",
     "安全代理人",
@@ -66,5 +66,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.2"
+  "version": "1.4.3"
 }
