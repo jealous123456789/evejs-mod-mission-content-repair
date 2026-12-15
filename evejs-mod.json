@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "",
+  "changelog": "血袭者索迪约部分内容包缺失补充",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.5/mission-content-repair-1.4.5.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.6/mission-content-repair-1.4.6.zip"
     }
   ],
   "evejsVersions": [
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "67dad2303ad39f813ff4dfb3195def2e2f10410ec49d51d8a3ae889e027d8ab1",
-  "sizeBytes": 20399646,
+  "sha256": "656ea96d12fa7d8e3dc4f3f70b911f331fd92e0b20cc0846d42e018208eed9e4",
+  "sizeBytes": 20420245,
   "tags": [
     "任务",
     "安全代理人",
@@ -66,5 +66,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.5"
+  "version": "1.4.6"
 }
