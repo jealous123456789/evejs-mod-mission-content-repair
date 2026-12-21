@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "重新调整了舰队编组，减少了护卫，增加了火力船，后勤编组增强，增加了旗舰数量\n菱形超旗登场增加了特效（红光一闪，祝诸君武运昌隆）\n重新调整了后勤逻辑，现在不会出现奶不上的情况了\n菱形怪增加了专门的反舰载机及无人机小队",
+  "changelog": "增加了五大海盗势力索迪约\n增强了火力船输出\n优化了菱形怪增援进场方式",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.10/mission-content-repair-1.4.10.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.11/mission-content-repair-1.4.11.zip"
     }
   ],
   "evejsVersions": [
@@ -43,7 +43,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-18",
+  "publishedAt": "2026-12-21",
   "readme": [
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
     "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
@@ -57,8 +57,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "086e913f7d46bf7a83cfb4c2ee9a6ef8121421431dbd1349193d1d52a472a11f",
-  "sizeBytes": 22457176,
+  "sha256": "4ba633f17bd7d5a720dd7b2716e6fb761a33ff0ef6e105910cc6667ddbe60ad1",
+  "sizeBytes": 22796321,
   "tags": [
     "任务",
     "安全代理人",
@@ -66,5 +66,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.10"
+  "version": "1.4.11"
 }
