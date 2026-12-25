@@ -5,19 +5,19 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "增加了五大海盗势力索迪约\n增强了火力船输出\n优化了菱形怪增援进场方式",
+  "changelog": "适配了261223.2服务端\n索迪约减少了增援舰队总数，每波从150调整为88，舰队编成减少后勤和功能船\n增加了菱形怪战巡，战列，无畏和泰坦的常规火力\n优化了增援舰队的落点\n远征和官方的机遇面板接驳\n根据原生端优化了故事线的发放",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
   ],
   "delisted": false,
-  "description": "对安全代理人任务，史诗线，故事线，DED死亡空间，远征及非评级复合体进行全面精修",
+  "description": "需搭配更合理掉落模组使用，补五势力海盗索迪约，对代理人任务，史诗线，故事线，死亡空间，远征及非评级复合体、海盗要塞修复",
   "displayName": "任务，远征，DED，非评级，海盗要塞修复",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.11/mission-content-repair-1.4.11.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.12/mission-content-repair-1.4.12.zip"
     }
   ],
   "evejsVersions": [
@@ -25,7 +25,8 @@
     "261108.x",
     "261115.x",
     "261126.x",
-    "261130.x"
+    "261130.x",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [
@@ -43,8 +44,9 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-25",
   "readme": [
+    "本模组需结合更合理的掉落模组共同使用",
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
     "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
     "燃烧者任务可正常刷出和完成，19 类燃烧者按任务数据中的真实势力、舰型和归属修正，避免套错势力或掉落。",
@@ -57,8 +59,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "4ba633f17bd7d5a720dd7b2716e6fb761a33ff0ef6e105910cc6667ddbe60ad1",
-  "sizeBytes": 22796321,
+  "sha256": "39e7dcb8aef7ec9a0d832994d284d334cff85bef8bae4a1b5ccc8d1bf404abd3",
+  "sizeBytes": 22168108,
   "tags": [
     "任务",
     "安全代理人",
@@ -66,5 +68,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.11"
+  "version": "1.4.12"
 }
