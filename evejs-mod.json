@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "适配了261223.2服务端\n索迪约减少了增援舰队总数，每波从150调整为88，舰队编成减少后勤和功能船\n增加了菱形怪战巡，战列，无畏和泰坦的常规火力\n优化了增援舰队的落点\n远征和官方的机遇面板接驳\n根据原生端优化了故事线的发放",
+  "changelog": "索迪约的旗舰菱形怪编成随玩家舰船以及是否组队进行4档动态调整，非原版船将面临最高档位海量旗舰菱形怪\n根据真人会战火力继续强化了各等级船只的火力",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.12/mission-content-repair-1.4.12.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.13/mission-content-repair-1.4.13.zip"
     }
   ],
   "evejsVersions": [
@@ -44,7 +44,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-27",
   "readme": [
     "本模组需结合更合理的掉落模组共同使用",
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
@@ -59,8 +59,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "39e7dcb8aef7ec9a0d832994d284d334cff85bef8bae4a1b5ccc8d1bf404abd3",
-  "sizeBytes": 22168108,
+  "sha256": "a56f77e31716ce2b0f9176d5061359eeaba6e9016a994215b925813eecfe02cb",
+  "sizeBytes": 22224143,
   "tags": [
     "任务",
     "安全代理人",
@@ -68,5 +68,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.12"
+  "version": "1.4.13"
 }
