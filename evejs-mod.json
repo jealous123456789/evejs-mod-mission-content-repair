@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "索迪约的旗舰菱形怪编成随玩家舰船以及是否组队进行4档动态调整，非原版船将面临最高档位海量旗舰菱形怪\n根据真人会战火力继续强化了各等级船只的火力",
+  "changelog": "菱形怪现在会捏蛋了",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.13/mission-content-repair-1.4.13.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.14/mission-content-repair-1.4.14.zip"
     }
   ],
   "evejsVersions": [
@@ -59,8 +59,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "a56f77e31716ce2b0f9176d5061359eeaba6e9016a994215b925813eecfe02cb",
-  "sizeBytes": 22224143,
+  "sha256": "3c5dd268f9edd3dd742bd6d1142b289cbca1ebce3d8ef7876e7aac778cda0f97",
+  "sizeBytes": 22225287,
   "tags": [
     "任务",
     "安全代理人",
@@ -68,5 +68,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.13"
+  "version": "1.4.14"
 }
