@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "新增了低安海盗要塞（血袭者古斯塔斯两个势力，通过星际代理处面板内遭遇战找到）\n修复了额外奖励箱掉落不发放的bug",
+  "changelog": "索迪约及海盗要塞额外奖励箱增加更多的奖励内容物，惊喜满满\n修正索迪约播种无法显示的bug，增加自愈功能",
   "conflicts": [
     "mission-repair",
     "evejs-yuan-zheng"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.16/mission-content-repair-1.4.16.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.17/mission-content-repair-1.4.17.zip"
     }
   ],
   "evejsVersions": [
@@ -44,7 +44,7 @@
   ],
   "history": [],
   "id": "mission-content-repair",
-  "publishedAt": "2027-01-01",
+  "publishedAt": "2027-01-02",
   "readme": [
     "本模组需结合更合理的掉落模组共同使用",
     "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
@@ -59,8 +59,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
   "requiresRestart": true,
-  "sha256": "79d710cbd652aab01cb1131b869e5a235ee855c9fbf323728c6b2a7900e96a87",
-  "sizeBytes": 26318003,
+  "sha256": "01d5c3c11c13a416c9a996761e99810b33d4d48ec43b58fe183e4c559a43d2ef",
+  "sizeBytes": 26977984,
   "tags": [
     "任务",
     "安全代理人",
@@ -68,5 +68,5 @@
     "远征",
     "海盗要塞"
   ],
-  "version": "1.4.16"
+  "version": "1.4.17"
 }
